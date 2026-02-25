@@ -1,0 +1,22 @@
+21:27:46 **** Incremental Build of configuration Debug for project Bai6-ThuVienChoGPIO ****
+make -j16 all 
+arm-none-eabi-gcc "../Src/bai1.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Src/bai1.d" -MT"Src/bai1.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/bai1.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/STM32/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc -o "Bai6-ThuVienChoGPIO.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\STM32\HATHIKIMCHI_HETHONGNHUNGIOT\Bai6-ThuVienChoGPIO\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Bai6-ThuVienChoGPIO.map" -Wl,--gc-sections -static -L"D:\STM32\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Bai6-ThuVienChoGPIO.elf
+ 
+arm-none-eabi-size   Bai6-ThuVienChoGPIO.elf 
+arm-none-eabi-objdump -h -S  Bai6-ThuVienChoGPIO.elf  > "Bai6-ThuVienChoGPIO.list"
+arm-none-eabi-objcopy  -O binary  Bai6-ThuVienChoGPIO.elf  "Bai6-ThuVienChoGPIO.bin"
+   text	   data	    bss	    dec	    hex	filename
+   1644	      8	   1568	   3220	    c94	Bai6-ThuVienChoGPIO.elf
+Finished building: default.size.stdout
+ 
+Finished building: Bai6-ThuVienChoGPIO.bin
+ 
+Finished building: Bai6-ThuVienChoGPIO.list
+ 
+
+21:27:46 Build Finished. 0 errors, 0 warnings. (took 600ms)
+

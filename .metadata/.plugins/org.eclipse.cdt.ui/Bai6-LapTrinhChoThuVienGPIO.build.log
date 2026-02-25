@@ -1,0 +1,10 @@
+14:55:58 **** Incremental Build of configuration Debug for project Bai6-LapTrinhChoThuVienGPIO ****
+make -j16 all 
+arm-none-eabi-size   Bai6-LapTrinhChoThuVienGPIO.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7096	     20	   1636	   8752	   2230	Bai6-LapTrinhChoThuVienGPIO.elf
+Finished building: default.size.stdout
+ 
+
+14:55:58 Build Finished. 0 errors, 0 warnings. (took 165ms)
+
